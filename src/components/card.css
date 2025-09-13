@@ -1,0 +1,23 @@
+body{
+    background-color: aquamarine;
+}
+div{
+    background-color: white;
+    margin-left: 10px;
+    border-radius: 16px;
+    width: 320px;
+    flex: auto;
+
+    
+}
+img{
+    border-radius: 8px;
+    margin-top: 10px;
+}
+h1{
+    margin: -4px;
+}
+p{
+    margin: -2px;
+    padding-bottom: 10px;
+}
